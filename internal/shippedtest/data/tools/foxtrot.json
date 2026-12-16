@@ -1,0 +1,29 @@
+{
+  "id": "foxtrot",
+  "name": "Foxtrot View",
+  "category": "two",
+  "mandatory": false,
+  "description": "Foxtrot View: made up for the tests.",
+  "source": {
+    "type": "manual",
+    "homepage": "https://foxtrot.example/",
+    "notes": "Import your own copy."
+  },
+  "archive": true,
+  "executable": "FoxtrotView.exe",
+  "default_context": "domain_user",
+  "tasks": [
+    {
+      "id": "foxtrot-run",
+      "name": "Foxtrot Assessment (interactive)",
+      "description": "Foxtrot Assessment (interactive): made up.",
+      "args": [],
+      "interactive": true,
+      "output_globs": [
+        "Foxtrot_*.csv"
+      ],
+      "expect_exit_zero": false,
+      "timeout_seconds": 0
+    }
+  ]
+}

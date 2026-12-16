@@ -1,0 +1,80 @@
+name: CI
+
+# Builds and tests ADMuster. The main job mirrors what runs locally
+# (vet + tests + build + package). The `race` job covers the one check that cannot
+# run on the CGO-disabled build host: the Go race detector, which needs a C
+# toolchain (present on the GitHub-hosted Windows runners).
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-test:
+    name: vet + test + build (windows x64)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.x'
+          check-latest: true
+      - name: go vet
+        run: go vet ./...
+        env:
+          CGO_ENABLED: '0'
+          GOOS: windows
+          GOARCH: amd64
+      - name: go test
+        # -v so that a test that skips itself is visible: a skipped check must not
+        # look like a passed one. Each is shown as a warning on the run's page.
+        shell: pwsh
+        run: |
+          go test -v ./... | Tee-Object -FilePath test-output.txt
+          $code = $LASTEXITCODE
+          $skipped = @(Select-String -Path test-output.txt -Pattern '^\s*--- SKIP: (\S+)' | ForEach-Object { $_.Matches[0].Groups[1].Value })
+          foreach ($name in $skipped) { Write-Output "::warning title=Skipped test::$name did not run: its reason is in this step's log" }
+          Write-Output "Skipped tests: $($skipped.Count)"
+          exit $code
+        env:
+          CGO_ENABLED: '0'
+          GOOS: windows
+          GOARCH: amd64
+      - name: build single exe
+        run: go build -trimpath -ldflags "-s -w -X main.version=${{ github.ref_name }}" -o build/admuster.exe ./cmd/admuster
+        env:
+          CGO_ENABLED: '0'
+          GOOS: windows
+          GOARCH: amd64
+      - name: package
+        shell: powershell
+        run: .\package.ps1 -Version 0.0.0
+      - name: the package carries the licence
+        shell: pwsh
+        run: |
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $zip = [IO.Compression.ZipFile]::OpenRead('build/dist/admuster-v0.0.0-public.zip')
+          try { if (-not ($zip.Entries | Where-Object FullName -ceq 'LICENSE')) { throw 'LICENSE missing from the package' } } finally { $zip.Dispose() }
+      - name: sha256
+        run: Get-FileHash build/admuster.exe -Algorithm SHA256
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: admuster-exe
+          path: build/admuster.exe
+
+  race:
+    name: race detector (needs C toolchain)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.27.x'
+          check-latest: true
+      - name: go test -race
+        # CGO + the gcc shipped on the Windows runner enable the race detector.
+        run: go test -race ./...
+        env:
+          CGO_ENABLED: '1'

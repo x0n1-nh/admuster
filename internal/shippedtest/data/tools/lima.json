@@ -1,0 +1,28 @@
+{
+  "id": "lima",
+  "name": "Lima Extra",
+  "category": "four",
+  "mandatory": false,
+  "bruteforce_addon": true,
+  "description": "Lima Extra: made up for the tests.",
+  "source": {
+    "type": "manual",
+    "homepage": "https://lima.example/",
+    "notes": "Agreed separately."
+  },
+  "archive": false,
+  "executable": "",
+  "default_context": "domain_admin",
+  "requires_admin": true,
+  "tasks": [
+    {
+      "id": "lima-run",
+      "name": "Lima (separately agreed)",
+      "description": "Lima (separately agreed): made up.",
+      "args": [],
+      "manual": true,
+      "timeout_seconds": 0,
+      "expect_exit_zero": true
+    }
+  ]
+}

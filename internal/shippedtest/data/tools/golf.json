@@ -1,0 +1,44 @@
+{
+  "id": "golf",
+  "name": "Golf Inventory",
+  "category": "three",
+  "mandatory": false,
+  "description": "Golf Inventory: made up for the tests.",
+  "source": {
+    "type": "builtin",
+    "notes": "A script of the program."
+  },
+  "archive": false,
+  "executable": "golf_inventory.ps1",
+  "interpreter": "powershell",
+  "default_context": "standard_user",
+  "requires": [
+    {
+      "kind": "powershell_module",
+      "name": "ActiveDirectory",
+      "alt_files": [
+        "ActiveDirectory.psd1"
+      ],
+      "hint": "Install the ActiveDirectory module."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "golf-inventory",
+      "name": "Golf inventory",
+      "description": "Golf inventory: made up.",
+      "args": [
+        "-Where",
+        "{{dc}}",
+        "-Into",
+        "{{workdir}}"
+      ],
+      "output_globs": [
+        "golf_a.csv",
+        "golf_b.csv"
+      ],
+      "timeout_seconds": 480,
+      "expect_exit_zero": true
+    }
+  ]
+}

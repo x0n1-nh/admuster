@@ -1,0 +1,115 @@
+
+Checking for newer releases. Checking changes nothing.
+
+  Tool             Pinned          Installed      Latest       Result
+  --------------------------------------------------------------------------------------------
+  EchoLookup       -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://echo.example/
+  BravoCollect     v5.1.0          -              v5.2.0       newer version available
+  Lima Extra       -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://lima.example/
+  AlphaCheck       1.0.0           -              1.0.0        up to date
+  DeltaReport      commit d2d2d2d… -              -            manual check required
+      downloaded from a fixed address, so no latest version can be determined; see https://delta.example/
+  IndiaScript      commit e5e5e5e… -              -            embedded, frozen at pinned commit
+      carried inside the program; there is no update path
+  KiloHand         -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://kilo.example/
+  hotel-query      -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://hotel.example/
+  CharlieScan      v0.4.0          -              v0.4.0       up to date
+  Golf Inventory   -               -              -            N/A
+      comes with the program
+  Foxtrot View     -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://foxtrot.example/
+  JulietScript     zip 2031-01-01… -              -            check failed
+      download juliet.py: 404 Not Found
+
+Newer versions (each is shown in full before anything changes):
+  1) Review BravoCollect v5.1.0 -> v5.2.0
+  2) Back
+Select [2]: 
+Downloading BravoCollect v5.2.0 to compute its SHA-256. Nothing changes until you approve.
+
+  current pin : v5.1.0
+    sha256    : <SHA256>
+  new version : v5.2.0
+    sha256    : <SHA256>
+    file      : bravo-v5.2.0.zip
+  GitHub publishes no digest for this file: the SHA-256 is simply what was received.
+  Compare it with a value from the author, if one is published, before approving.
+  Approve BravoCollect v5.2.0 as the pinned version? [y/N]:   Not approved. Nothing changed.
+
+Newer versions (each is shown in full before anything changes):
+  1) Review BravoCollect v5.1.0 -> v5.2.0
+  2) Back
+Select [2]: 
+Downloading BravoCollect v5.2.0 to compute its SHA-256. Nothing changes until you approve.
+
+  current pin : v5.1.0
+    sha256    : <SHA256>
+  new version : v5.2.0
+    sha256    : <SHA256>
+    file      : bravo-v5.2.0.zip
+  GitHub publishes no digest for this file: the SHA-256 is simply what was received.
+  Compare it with a value from the author, if one is published, before approving.
+  Approve BravoCollect v5.2.0 as the pinned version? [y/N]:   BravoCollect is now pinned at v5.2.0 (data/tools/bravo.json).
+  It is not installed yet: use 'Download / update a tool'.
+Press Enter to continue...
+Select a tool to download/update:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: installed CharlieScan v0.4.0 (sha256 <SHA256-12>)
+Press Enter to continue...
+Checking for newer releases. Checking changes nothing.
+
+  Tool             Pinned          Installed      Latest       Result
+  --------------------------------------------------------------------------------------------
+  EchoLookup       -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://echo.example/
+  BravoCollect     v5.2.0          -              v5.2.0       up to date
+      this pin was approved by the operator on <TIME>
+  Lima Extra       -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://lima.example/
+  AlphaCheck       1.0.0           -              1.0.0        up to date
+  DeltaReport      commit d2d2d2d… -              -            manual check required
+      downloaded from a fixed address, so no latest version can be determined; see https://delta.example/
+  IndiaScript      commit e5e5e5e… -              -            embedded, frozen at pinned commit
+      carried inside the program; there is no update path
+  KiloHand         -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://kilo.example/
+  hotel-query      -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://hotel.example/
+  CharlieScan      v0.4.0          v0.4.0         v0.4.0       up to date
+  Golf Inventory   -               -              -            N/A
+      comes with the program
+  Foxtrot View     -               -              -            managed by its own import/build flow
+      nothing is fetched automatically — check for a newer version at https://foxtrot.example/
+  JulietScript     zip 2031-01-01… -              -            check failed
+      download juliet.py: 404 Not Found
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… no     -              -            MISSING TOOL
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… yes    v0.4.0         pinned-sha2… READY
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL

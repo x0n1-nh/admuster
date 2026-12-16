@@ -1,0 +1,22 @@
+Checking antivirus protection, this takes a few seconds...
+Antivirus protection check (read-only)
+  Security Center products: none listed
+  Defender cmdlet: module absent, real-time unknown, antivirus unknown, tamper protection unknown
+  could not determine: Windows Security Center (root/SecurityCenter2) could not be queried: synthetic error
+
+  *** PROTECTION DETECTION WAS INCONCLUSIVE: treated as possibly active ***
+  This program, or a tool it starts, may be quarantined while it runs, and a run
+  cut off that way can lose its own evidence.
+
+  Your options:
+    1. Quit. Have real-time protection turned off by whoever is authorised to,
+       as the rules of the engagement say, then start the program again.
+    2. Continue at this risk: in an interactive console type exactly
+       I ACCEPT THE QUARANTINE RISK
+    3. Scripted runs: start the program with --protection-ack
+  2 and 3 are recorded in every campaign this session touches. An exclusion agreed
+  with the client does not show in this check. This program changes no protection
+  setting and no exclusion.
+
+  The input is not an interactive console, so no phrase is asked.
+  Stopped. No tool was touched and nothing was written. Exit code 20.

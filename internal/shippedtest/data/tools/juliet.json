@@ -1,0 +1,33 @@
+{
+  "id": "juliet",
+  "name": "JulietScript",
+  "category": "two",
+  "mandatory": false,
+  "description": "JulietScript: made up for the tests.",
+  "source": {
+    "type": "embedded",
+    "tag": "zip 2031-01-01 (example/juliet default branch)",
+    "sha256": "4f38035b3235cf339c7cbc72b39fdd740dc49a9d2ee938134705fa2c670dd18a",
+    "check_url": "https://raw.githubusercontent.com/example/juliet/HEAD/juliet.py",
+    "homepage": "https://juliet.example/",
+    "notes": "Written to tools\\juliet only on request."
+  },
+  "archive": false,
+  "executable": "juliet.py",
+  "interpreter": "python",
+  "default_context": "standard_user",
+  "tasks": [
+    {
+      "id": "juliet-collect",
+      "name": "Juliet collection (manual)",
+      "description": "Juliet collection (manual): made up.",
+      "args": [],
+      "manual": true,
+      "output_globs": [
+        "juliet.txt"
+      ],
+      "expect_exit_zero": true,
+      "timeout_seconds": 0
+    }
+  ]
+}

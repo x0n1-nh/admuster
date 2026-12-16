@@ -1,0 +1,34 @@
+{
+  "id": "charlie",
+  "name": "CharlieScan",
+  "category": "three",
+  "mandatory": false,
+  "description": "CharlieScan: made up for the tests.",
+  "source": {
+    "type": "github_release",
+    "repo": "example/charlie",
+    "asset_pattern": "^charlie\\.exe$",
+    "tag": "v0.4.0",
+    "sha256": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+    "homepage": "https://charlie.example/"
+  },
+  "archive": false,
+  "executable": "charlie.exe",
+  "default_context": "standard_user",
+  "tasks": [
+    {
+      "id": "charlie-scan",
+      "name": "Charlie scan",
+      "description": "Charlie scan: made up.",
+      "args": [
+        "scan",
+        "{{domain}}"
+      ],
+      "timeout_seconds": 300,
+      "expect_exit_zero": false,
+      "output_globs": [
+        "charlie.log"
+      ]
+    }
+  ]
+}

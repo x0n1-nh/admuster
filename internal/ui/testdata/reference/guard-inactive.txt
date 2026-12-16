@@ -1,0 +1,5 @@
+Checking antivirus protection, this takes a few seconds...
+Antivirus protection check (read-only)
+  Security Center products: none listed
+  Defender cmdlet: module absent, real-time unknown, antivirus unknown, tamper protection unknown
+  Protection state: inactive. Continuing; the state is recorded in each campaign.

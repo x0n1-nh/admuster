@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "example",
+  "name": "Example",
+  "version": "1.0.0",
+  "description": "Writes the version of PowerShell as CSV. Uses no network.",
+  "category": "inventory",
+  "effects": "read-only",
+  "provenance": {
+    "author": "ADMuster",
+    "origin": "demo/integrations/example in the program's package",
+    "license": "same terms as the program"
+  },
+  "platforms": ["windows/amd64"],
+  "artifact": {
+    "file": "example.ps1",
+    "version": "1.0.0",
+    "sha256": "20368f638e4fbac451ec62544a2a3954a8c374721853621ad6497a36410635ac",
+    "archive": false
+  },
+  "run": { "executable": "example.ps1", "interpreter": "powershell", "context": "standard_user" },
+  "tasks": [
+    {
+      "id": "example-run",
+      "name": "Write example.csv",
+      "args": ["-OutDir", "{{workdir}}"],
+      "timeout_seconds": 60,
+      "expect_exit_zero": true,
+      "outputs": [{ "glob": "example.csv", "format": "csv", "required": true }]
+    }
+  ]
+}

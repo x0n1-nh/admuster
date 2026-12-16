@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "example-rootdse",
+  "name": "Example: directory root",
+  "version": "1.0.0",
+  "description": "Reads the public root entry of the directory and writes it as CSV.",
+  "category": "inventory",
+  "effects": "read-only",
+  "provenance": { "author": "ADMuster project", "origin": "https://example.org/rootdse", "license": "MIT", "reviewed_by": "A. Reviewer" },
+  "platforms": ["windows/amd64"],
+  "requires": [{ "kind": "command", "name": "powershell.exe", "hint": "Part of Windows." }],
+  "artifact": { "file": "rootdse.ps1", "version": "1.0.0", "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef", "archive": false },
+  "run": { "executable": "rootdse.ps1", "interpreter": "powershell", "context": "standard_user", "writes_beside": ["cache/*.tmp"] },
+  "tasks": [{
+    "id": "example-rootdse-read",
+    "name": "Read directory root",
+    "args": ["-Server", "{{dc}}", "-OutDir", "{{workdir}}"],
+    "timeout_seconds": 120,
+    "expect_exit_zero": true,
+    "outputs": [{ "glob": "rootdse.csv", "format": "csv", "required": true }, { "glob": "notes-*.txt", "format": "other", "required": false }]
+  }],
+  "parser": null
+}

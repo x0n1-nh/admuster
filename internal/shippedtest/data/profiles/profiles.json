@@ -1,0 +1,31 @@
+{
+  "profiles": [
+    {
+      "name": "Standard",
+      "description": "Some of the tools of the tests.",
+      "offline": false,
+      "tools": [
+        "charlie",
+        "golf",
+        "bravo",
+        "alpha"
+      ]
+    },
+    {
+      "name": "Offline",
+      "description": "No downloads.",
+      "offline": true,
+      "tools": [
+        "kilo",
+        "golf",
+        "echo"
+      ]
+    },
+    {
+      "name": "Custom",
+      "description": "Start from an empty selection and enable tools individually.",
+      "offline": false,
+      "tools": []
+    }
+  ]
+}

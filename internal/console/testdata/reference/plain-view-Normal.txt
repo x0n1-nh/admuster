@@ -1,0 +1,22 @@
+
+=== ADMuster - Example Corp / REF-3 ===
+Domain: corp.example  DC: dc01.corp.example  Profile: Custom  Verbosity: Normal  Display: plain (append-only)
+Tasks planned: 7
+------------------------------------------------------------
+[<CLOCK>] START   [1/7] Tool A - Completes  (context: Domain User)
+[<CLOCK>] COMPLETED Tool A - Completes  (<DURATION>, exit 0)
+[<CLOCK>] START   [2/7] Tool B - Fails  (context: Domain User)
+[<CLOCK>] FAILED  Tool B - Fails  (<DURATION>, exit 1): non-zero exit code 1
+[<CLOCK>]         cause: synthetic failure
+[<CLOCK>] START   [3/7] Tool C - Times out  (context: Domain User)
+[<CLOCK>] TIMEOUT Tool C - Times out  (<DURATION>, exit 0): timeout after 1h0m0s
+[<CLOCK>] START   [4/7] Tool D - Is stopped  (context: Domain User)
+[<CLOCK>] CANCELLED Tool D - Is stopped  (<DURATION>, exit 0): cancelled by operator (interrupt)
+[<CLOCK>] BLOCKED Tool E - Is blocked: blocked by preflight: MISSING TOOL: synthetic
+[<CLOCK>] START   [6/7] Tool F - Is driven by hand  (context: Domain User)
+[<CLOCK>]         to do: Open the window, choose the synthetic option, then close it.
+[<CLOCK>] COMPLETED Tool F - Is driven by hand  (<DURATION>, exit 0)
+[<CLOCK>] info    synthetic information
+------------------------------------------------------------
+Run ended after <DURATION> - progress 85% (6/7) - success 28% (2/7)
+done 2, failed 2, cancelled 1, other finished 1, pending 1

@@ -1,0 +1,35 @@
+
+=== Settings ===
+  1) Offline mode        : true
+  2) Verbosity           : normal
+  3) Offer AES-256 archive option: false  (the standard ZIP stays the default)
+  4) Default timeout (s) : 60
+  5) Default output root : campaigns
+  6) Tools directory     : tools
+  7) Console display     : plain -> plain (plain display selected)
+Edit:
+  1) Toggle offline mode
+  2) Set verbosity
+  3) Toggle AES-256 archive option
+  4) Set default timeout
+  5) Set default output root
+  6) Set console display (auto / dynamic / plain)
+  7) Save & back
+Select [7]: 
+=== Settings ===
+  1) Offline mode        : false
+  2) Verbosity           : normal
+  3) Offer AES-256 archive option: false  (the standard ZIP stays the default)
+  4) Default timeout (s) : 60
+  5) Default output root : campaigns
+  6) Tools directory     : tools
+  7) Console display     : plain -> plain (plain display selected)
+Edit:
+  1) Toggle offline mode
+  2) Set verbosity
+  3) Toggle AES-256 archive option
+  4) Set default timeout
+  5) Set default output root
+  6) Set console display (auto / dynamic / plain)
+  7) Save & back
+Select [7]: settings saved.

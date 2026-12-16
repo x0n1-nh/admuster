@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "example-rootdse",
+  "name": "Example: directory root",
+  "version": "1.0.0",
+  "description": "Reads the root entry of the directory, which every domain controller shows without credentials, and writes it as CSV.",
+  "category": "inventory",
+  "effects": "read-only",
+  "provenance": {
+    "author": "ADMuster",
+    "origin": "demo/integrations/example-rootdse in the program's package",
+    "license": "same terms as the program"
+  },
+  "platforms": ["windows/amd64"],
+  "artifact": {
+    "file": "rootdse.ps1",
+    "version": "1.0.0",
+    "sha256": "a5c7c402be0f65452b8d8700496073d49103e27f76f37b81793266f07b7e8e79",
+    "archive": false
+  },
+  "run": { "executable": "rootdse.ps1", "interpreter": "powershell", "context": "standard_user" },
+  "tasks": [
+    {
+      "id": "example-rootdse-read",
+      "name": "Read directory root",
+      "args": ["-Server", "{{dc}}", "-OutDir", "{{workdir}}"],
+      "timeout_seconds": 120,
+      "expect_exit_zero": true,
+      "outputs": [{ "glob": "rootdse.csv", "format": "csv", "required": true }]
+    }
+  ]
+}

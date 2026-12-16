@@ -1,0 +1,5 @@
+Checking antivirus protection, this takes a few seconds...
+Antivirus protection check (read-only)
+  Windows Defender: real-time on, signatures current
+  Defender cmdlet: module present, real-time true, antivirus unknown, tamper protection unknown
+  Not blocked: demo mode runs simulated tools only.

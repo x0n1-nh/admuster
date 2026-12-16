@@ -1,0 +1,36 @@
+{
+  "id": "alpha",
+  "name": "AlphaCheck",
+  "category": "one",
+  "mandatory": false,
+  "description": "AlphaCheck: made up for the tests.",
+  "source": {
+    "type": "github_release",
+    "repo": "example/alpha",
+    "asset_pattern": "^AlphaCheck-[0-9.]+\\.zip$",
+    "tag": "1.0.0",
+    "sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "homepage": "https://alpha.example/"
+  },
+  "archive": true,
+  "executable": "AlphaCheck.exe",
+  "default_context": "standard_user",
+  "tasks": [
+    {
+      "id": "alpha-check",
+      "name": "Alpha Check",
+      "description": "Alpha Check: made up.",
+      "args": [
+        "--of",
+        "{{domain}}",
+        "--to",
+        "{{workdir}}"
+      ],
+      "output_globs": [
+        "alpha.txt"
+      ],
+      "expect_exit_zero": true,
+      "timeout_seconds": 600
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+==============================================================
+  ADMuster  vreference
+  Active Directory Security Assessment — collection runner
+==============================================================
+  Base dir : .
+  Tools dir: tools
+  Elevated : false    Offline: true    Demo: false
+  Antivirus protection at startup: inactive
+  Note: running without local admin; elevated tasks will prompt via UAC.
+
+Main menu:
+  1) New campaign
+  2) Resume / open existing campaign
+  3) Tool Manager
+  4) Windows Defender check
+  5) Settings
+  6) Quit
+Select [1]:   invalid selection
+Select [1]: 
+=== Campaign Setup ===
+Client name:   (required)
+Client name: Campaign ID [ADMUSTER-<DATE>]: Target domain (FQDN): Domain Controller (FQDN): Domain Controller IP (optional): Output directory [campaigns/Example_Corp_REF-1_<STAMP>]: Will administrative rights be available (local admin via UAC and/or Domain Admin credentials)? [y/N]:   please answer y or n
+Will administrative rights be available (local admin via UAC and/or Domain Admin credentials)? [y/N]:   -> Tasks will run only as Standard User / Domain User. Tools whose recommended context is
+     administrative are downgraded and flagged (their results may be partial).
+Enable Lima Extra? (registered as a separate, non-automated task) [y/N]: Console verbosity:
+  1) Normal
+  2) Verbose
+  3) Debug
+Select [1]: 
+Scope validation:
+  - Lima Extra enabled but no admin privileges declared (it requires Domain Administrator)
+Continue despite the above? [y/N]: 
+Select a campaign profile:
+  1) Standard   — Some of the tools of the tests.
+  2) Offline    — No downloads.
+  3) Custom     — Start from an empty selection and enable tools individually.
+Select [1]:   Profile 'Standard' selected (a preset tool list).
+  Downloads are DISABLED for this campaign (Offline mode is enabled in Settings); only already-available tools are used.
+
+Select tools (profile 'Standard' preset; toggle any):
+   1) [ ] EchoLookup         [three] (recommended)
+   2) [x] BravoCollect       [two] (recommended)
+   3) [ ] Lima Extra         [four] (optional)
+   4) [x] AlphaCheck         [one] (optional)
+   5) [ ] DeltaReport        [one] (optional)
+   6) [ ] IndiaScript        [one] (optional)
+   7) [ ] KiloHand           [one] (optional)
+   8) [ ] hotel-query        [one] (optional)
+   9) [x] CharlieScan        [three] (optional)
+  10) [x] Golf Inventory     [three] (optional)
+  11) [ ] Foxtrot View       [two] (optional)
+  12) [ ] JulietScript       [two] (optional)
+  Enter a number to toggle, 'a' all, 'n' none, or press Enter to confirm.
+>   invalid input
+
+Select tools (profile 'Standard' preset; toggle any):
+   1) [ ] EchoLookup         [three] (recommended)
+   2) [x] BravoCollect       [two] (recommended)
+   3) [ ] Lima Extra         [four] (optional)
+   4) [x] AlphaCheck         [one] (optional)
+   5) [ ] DeltaReport        [one] (optional)
+   6) [ ] IndiaScript        [one] (optional)
+   7) [ ] KiloHand           [one] (optional)
+   8) [ ] hotel-query        [one] (optional)
+   9) [x] CharlieScan        [three] (optional)
+  10) [x] Golf Inventory     [three] (optional)
+  11) [ ] Foxtrot View       [two] (optional)
+  12) [ ] JulietScript       [two] (optional)
+  Enter a number to toggle, 'a' all, 'n' none, or press Enter to confirm.
+> 
+  NOTE: recommended tool(s) not selected: EchoLookup
+  (recorded in the campaign summary)
+
+View / edit tool parameters before running? [y/N]: 
+Execution context = the Windows identity each task runs as:
+  (no administrative rights declared: only Standard User and Domain User are available)
+  Standard User        — your current, non-elevated account
+  Local Administrator  — elevated via a native UAC prompt
+  Domain User/Admin    — alternate domain credentials (entered at run time, never stored)
+Customize execution context per task? (otherwise each tool's recommended context is used) [y/N]: 
+=== Execution plan ===
+Client: Example Corp   Campaign: REF-1   Domain: corp.example
+Output: campaigns/ref
+
+  #   Tool             Task                         Context              Type    
+  ------------------------------------------------------------------------------------
+  1   BravoCollect     Bravo Collection             Domain User          auto    
+        args: collect --into campaigns/ref/tools/bravo/bravo-collect
+  2   AlphaCheck       Alpha Check                  Standard User        auto    
+        args: --of corp.example --to campaigns/ref/tools/alpha/alpha-check
+  3   CharlieScan      Charlie scan                 Standard User        auto    
+        args: scan corp.example
+  4   Golf Inventory   Golf inventory               Standard User        auto    
+        args: -Where dc01.corp.example -Into campaigns/ref/tools/golf/golf-inventory
+
+  4 task(s) enabled.
+
+=== Tool acquisition ===
+  4 selected tool(s) missing: BravoCollect, AlphaCheck, CharlieScan, Golf Inventory
+  None can be acquired now (offline: downloads disabled). They will be reported by the preflight.
+
+=== Preflight (read-only readiness check) ===
+  #   Tool             Task                         Context              Readiness
+  ------------------------------------------------------------------------------------------
+  1   BravoCollect     Bravo Collection             Domain User          MISSING TOOL
+        why: MISSING TOOL: BravoCollect.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  2   AlphaCheck       Alpha Check                  Standard User        MISSING TOOL
+        why: MISSING TOOL: AlphaCheck.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  3   CharlieScan      Charlie scan                 Standard User        MISSING TOOL
+        why: MISSING TOOL: charlie.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  4   Golf Inventory   Golf inventory               Standard User        MISSING TOOL
+        why: MISSING TOOL: golf_inventory.ps1 not found in the tool folder
+        fix: bundled with the orchestrator: restart it to re-extract the script
+
+  0 task(s) ready to run, 4 not runnable.
+
+  NO EXECUTABLE TASKS: every task in this plan is blocked (see preflight above).
+  Running it would launch nothing. Fix the prerequisites and use Resume, or produce a
+  diagnostic report now (summary, validation and archive, with each task recorded as BLOCKED).
+
+Proceed:
+  1) Save campaign and return to menu (fix prerequisites, then Resume)
+  2) Dry-run (show resolved commands, execute nothing)
+  3) Generate diagnostic report now (no tool is launched, no credentials asked)
+  4) Discard
+Select [1]:   invalid selection
+Select [1]: 
+=== ADMuster - Example Corp / REF-1 ===
+Domain: corp.example  DC: dc01.corp.example  Profile: Standard  Verbosity: Normal  Display: plain (append-only)
+Tasks planned: 4
+------------------------------------------------------------
+[<CLOCK>] BLOCKED BravoCollect - Bravo Collection: blocked by preflight: MISSING TOOL: BravoCollect.exe not found in the tool folder
+[<CLOCK>] BLOCKED AlphaCheck - Alpha Check: blocked by preflight: MISSING TOOL: AlphaCheck.exe not found in the tool folder
+[<CLOCK>] BLOCKED CharlieScan - Charlie scan: blocked by preflight: MISSING TOOL: charlie.exe not found in the tool folder
+[<CLOCK>] BLOCKED Golf Inventory - Golf inventory: blocked by preflight: MISSING TOOL: golf_inventory.ps1 not found in the tool folder
+------------------------------------------------------------
+Run ended after <DURATION> - progress 100% (4/4) - success 0% (0/4)
+done 0, failed 0, cancelled 0, other finished 4, pending 0
+
+  archive : ./campaigns/ref.zip
+  format     : standard ZIP (extractable by Windows Explorer)
+  verified   : true
+  sha256     : <SHA256> (sidecar ref.zip.sha256)
+
+=== Campaign finished ===
+  status      : FAILED
+  progress    : 100% (4/4 finished)   success rate: 0% (0/4 succeeded)
+  completed: 0 · failed: 0 · timeout: 0 · cancelled: 0 · skipped/blocked: 4 · pending: 0 · manual: 0
+    - Bravo Collection [blocked]: preflight: MISSING TOOL: BravoCollect.exe not found in the tool folder
+    - Alpha Check [blocked]: preflight: MISSING TOOL: AlphaCheck.exe not found in the tool folder
+    - Charlie scan [blocked]: preflight: MISSING TOOL: charlie.exe not found in the tool folder
+    - Golf inventory [blocked]: preflight: MISSING TOOL: golf_inventory.ps1 not found in the tool folder
+  output dir  : campaigns/ref
+  summary     : campaigns/ref/summary.md
+  logs        : campaigns/ref/logs
+  resume      : available (main menu 2 -> Resume) to re-run failed/blocked/pending tasks
+Press Enter to continue...
+Main menu:
+  1) New campaign
+  2) Resume / open existing campaign
+  3) Tool Manager
+  4) Windows Defender check
+  5) Settings
+  6) Quit
+Select [1]: 
+Select a campaign to open:
+  1) campaigns/ref
+  2) Enter a path manually
+Select [1]: 
+=== Campaign Example Corp / REF-1 ===
+Domain: corp.example   DC: dc01.corp.example   Profile: Standard   Status: FAILED   Verbosity: normal
+
+  #   Tool             Task                       Context          Status     Exit
+  ------------------------------------------------------------------------------------
+  1   BravoCollect     Bravo Collection           Domain User      blocked    0
+        args: collect --into campaigns/ref/tools/bravo/bravo-collect
+        preflight: MISSING TOOL: BravoCollect.exe not found in the tool folder
+  2   AlphaCheck       Alpha Check                Standard User    blocked    0
+        args: --of corp.example --to campaigns/ref/tools/alpha/alpha-check
+        preflight: MISSING TOOL: AlphaCheck.exe not found in the tool folder
+  3   CharlieScan      Charlie scan               Standard User    blocked    0
+        args: scan corp.example
+        preflight: MISSING TOOL: charlie.exe not found in the tool folder
+  4   Golf Inventory   Golf inventory             Standard User    blocked    0
+        args: -Where dc01.corp.example -Into campaigns/ref/tools/golf/golf-inventory
+        preflight: MISSING TOOL: golf_inventory.ps1 not found in the tool folder
+
+Action:
+  1) Resume (run pending/failed/blocked tasks)
+  2) Selective rerun (choose tasks)
+  3) Re-finalize outputs (manifest, archive, summary)
+  4) Dry-run
+  5) Change console verbosity (current: normal)
+  6) Back
+Select [1]: 
+=== Preflight (read-only readiness check) ===
+  #   Tool             Task                         Context              Readiness
+  ------------------------------------------------------------------------------------------
+  1   BravoCollect     Bravo Collection             Domain User          MISSING TOOL
+        why: MISSING TOOL: BravoCollect.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  2   AlphaCheck       Alpha Check                  Standard User        MISSING TOOL
+        why: MISSING TOOL: AlphaCheck.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  3   CharlieScan      Charlie scan                 Standard User        MISSING TOOL
+        why: MISSING TOOL: charlie.exe not found in the tool folder
+        fix: download it (Tool Manager > Download / update), or import a portable copy when offline
+  4   Golf Inventory   Golf inventory               Standard User        MISSING TOOL
+        why: MISSING TOOL: golf_inventory.ps1 not found in the tool folder
+        fix: bundled with the orchestrator: restart it to re-extract the script
+
+  0 task(s) ready to run, 4 not runnable.
+
+=== Dry-run: resolved commands ===
+  [dry-run] NOT RUNNABLE (MISSING TOOL: BravoCollect.exe not found in the tool folder): [Domain User | BravoCollect] BravoCollect.exe (not installed) collect --into campaigns/ref/tools/bravo/bravo-collect
+  [dry-run] NOT RUNNABLE (MISSING TOOL: AlphaCheck.exe not found in the tool folder): [Standard User | AlphaCheck] AlphaCheck.exe (not installed) --of corp.example --to campaigns/ref/tools/alpha/alpha-check
+  [dry-run] NOT RUNNABLE (MISSING TOOL: charlie.exe not found in the tool folder): [Standard User | CharlieScan] charlie.exe (not installed) scan corp.example
+  [dry-run] NOT RUNNABLE (MISSING TOOL: golf_inventory.ps1 not found in the tool folder): [Standard User | Golf Inventory] powershell golf_inventory.ps1 (not installed) -Where dc01.corp.example -Into campaigns/ref/tools/golf/golf-inventory
+
+Dry-run complete. No tools were executed.
+Press Enter to continue...
+Main menu:
+  1) New campaign
+  2) Resume / open existing campaign
+  3) Tool Manager
+  4) Windows Defender check
+  5) Settings
+  6) Quit
+Select [1]: Goodbye.

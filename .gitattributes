@@ -1,0 +1,14 @@
+# Normalize line endings: LF in the repository for source and text files.
+* text=auto eol=lf
+
+# Binary types (never normalize).
+*.exe binary
+*.pdb binary
+*.zip binary
+*.png binary
+
+# The examples carry the fingerprint of their script: never convert line endings.
+demo/integrations/** -text
+
+# So do the scripts of the tests' made-up catalogue.
+internal/shippedtest/data/scripts/** -text

@@ -1,0 +1,10 @@
+{
+  "profiles": [
+    {
+      "name": "Custom",
+      "description": "Start from an empty selection and enable tools individually.",
+      "offline": false,
+      "tools": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hotel",
+  "name": "hotel-query",
+  "category": "one",
+  "mandatory": false,
+  "description": "hotel-query: made up for the tests.",
+  "source": {
+    "type": "manual",
+    "homepage": "https://hotel.example/",
+    "notes": "Needs python."
+  },
+  "archive": false,
+  "executable": "hotel-query.py",
+  "interpreter": "python",
+  "default_context": "domain_user",
+  "tasks": [
+    {
+      "id": "hotel-collect",
+      "name": "Hotel collection",
+      "description": "Hotel collection: made up.",
+      "args": [
+        "--at",
+        "{{dc}}",
+        "--as",
+        "{{username}}",
+        "--password",
+        "{{password}}"
+      ],
+      "output_globs": [
+        "hotel.txt"
+      ],
+      "timeout_seconds": 720,
+      "expect_exit_zero": true
+    }
+  ]
+}

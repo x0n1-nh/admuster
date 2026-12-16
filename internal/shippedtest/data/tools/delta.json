@@ -1,0 +1,37 @@
+{
+  "id": "delta",
+  "name": "DeltaReport",
+  "category": "one",
+  "mandatory": false,
+  "description": "DeltaReport: made up for the tests.",
+  "source": {
+    "type": "url",
+    "url": "https://raw.githubusercontent.com/example/DeltaReport/d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2/DeltaReport.ps1",
+    "tag": "commit d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2",
+    "sha256": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "homepage": "https://delta.example/"
+  },
+  "archive": false,
+  "executable": "DeltaReport.ps1",
+  "interpreter": "powershell",
+  "default_context": "domain_admin",
+  "requires_admin": false,
+  "tasks": [
+    {
+      "id": "delta-collect",
+      "name": "Delta Collection",
+      "description": "Delta Collection: made up.",
+      "args": [
+        "-Where",
+        "{{dc}}",
+        "-Into",
+        "{{workdir}}"
+      ],
+      "output_globs": [
+        "delta.csv"
+      ],
+      "timeout_seconds": 1200,
+      "expect_exit_zero": true
+    }
+  ]
+}

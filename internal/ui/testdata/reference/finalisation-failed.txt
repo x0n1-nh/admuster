@@ -1,0 +1,37 @@
+
+=== ADMuster - Example Corp / REF-2 ===
+Domain: corp.example  DC: dc01.corp.example  Profile:   Verbosity: Normal  Display: plain (append-only)
+Tasks planned: 1
+------------------------------------------------------------
+[<CLOCK>] BLOCKED AlphaCheck - Health check: blocked by preflight: MISSING TOOL: synthetic
+------------------------------------------------------------
+Run ended after <DURATION> - progress 100% (1/1) - success 0% (0/1)
+done 0, failed 0, cancelled 0, other finished 1, pending 0
+
+
+Archive format:
+  1) Standard ZIP - extractable natively by Windows Explorer (recommended)
+  2) AES-256 encrypted ZIP - NOT extractable by Windows Explorer (needs 7-Zip, WinZip or another AES-capable tool)
+Select [1]:   WARNING: Windows Explorer cannot open AES-256 archives (it fails with error 0x80004005).
+  The recipient will need 7-Zip, WinZip or another AES-capable extractor, and the password.
+  Archive password (at least 12 characters): 
+  the password must have at least 12 characters.
+
+Encryption was requested but no valid password was given:
+  1) Try again
+  2) Create a standard ZIP instead (NOT encrypted)
+  3) Create no archive
+Select [1]: 
+*** FINALIZATION FAILED: the campaign ended, but its deliverables are NOT complete ***
+    no archive was created: encryption was requested but not completed (no password, or it was refused)
+
+=== Campaign finished ===
+  status      : FAILED
+  progress    : 100% (1/1 finished)   success rate: 0% (0/1 succeeded)
+  completed: 0 · failed: 0 · timeout: 0 · cancelled: 0 · skipped/blocked: 1 · pending: 0 · manual: 0
+    - Health check [blocked]: preflight: MISSING TOOL: synthetic
+  output dir  : campaigns/ref
+  summary     : campaigns/ref/summary.md
+  logs        : campaigns/ref/logs
+  resume      : available (main menu 2 -> Resume) to re-run failed/blocked/pending tasks
+Press Enter to continue...

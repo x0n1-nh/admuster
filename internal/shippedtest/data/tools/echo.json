@@ -1,0 +1,48 @@
+{
+  "id": "echo",
+  "name": "EchoLookup",
+  "category": "three",
+  "mandatory": true,
+  "description": "EchoLookup: made up for the tests.",
+  "source": {
+    "type": "manual",
+    "homepage": "https://echo.example/",
+    "notes": "No release: import your own copy."
+  },
+  "archive": false,
+  "executable": "EchoLookup.exe",
+  "default_context": "domain_user",
+  "tasks": [
+    {
+      "id": "echo-all",
+      "name": "Echo, everything",
+      "description": "Echo, everything: made up.",
+      "args": [
+        "first",
+        "{{domain}}"
+      ],
+      "timeout_seconds": 240,
+      "expect_exit_zero": true,
+      "output_globs": [
+        "first.txt"
+      ]
+    },
+    {
+      "id": "echo-some",
+      "name": "Echo, some",
+      "description": "Echo, some: made up.",
+      "args": [
+        "second",
+        "{{domain}}"
+      ],
+      "depends_on": [
+        "echo-all"
+      ],
+      "timeout_seconds": 240,
+      "expect_exit_zero": true,
+      "output_globs": [
+        "second.txt"
+      ]
+    }
+  ]
+}

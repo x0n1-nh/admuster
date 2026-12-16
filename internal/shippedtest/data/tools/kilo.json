@@ -1,0 +1,31 @@
+{
+  "id": "kilo",
+  "name": "KiloHand",
+  "category": "one",
+  "mandatory": false,
+  "description": "KiloHand: made up for the tests.",
+  "source": {
+    "type": "manual",
+    "homepage": "https://kilo.example/",
+    "notes": "Import your own copy."
+  },
+  "archive": false,
+  "executable": "Kilo.exe",
+  "default_context": "standard_user",
+  "tasks": [
+    {
+      "id": "kilo-run",
+      "name": "Kilo (manual)",
+      "description": "Kilo (manual): made up.",
+      "args": [
+        "{{domain}}"
+      ],
+      "manual": true,
+      "output_globs": [
+        "kilo.txt"
+      ],
+      "timeout_seconds": 0,
+      "expect_exit_zero": false
+    }
+  ]
+}

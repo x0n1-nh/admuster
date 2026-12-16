@@ -1,0 +1,32 @@
+{
+  "id": "india",
+  "name": "IndiaScript",
+  "category": "one",
+  "mandatory": false,
+  "description": "IndiaScript: made up for the tests.",
+  "source": {
+    "type": "embedded",
+    "tag": "commit e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5",
+    "sha256": "2c487e7b4aafb8f92f4fdcca1d4cc496df1e509f8243bd4206cbeedfa7feab87",
+    "homepage": "https://india.example/",
+    "notes": "Unpacking writes India.ps1 to tools\\india. Some antivirus products may flag it."
+  },
+  "archive": false,
+  "executable": "India.ps1",
+  "interpreter": "powershell",
+  "default_context": "standard_user",
+  "tasks": [
+    {
+      "id": "india-dump",
+      "name": "India dump (manual)",
+      "description": "India dump (manual): made up.",
+      "args": [],
+      "manual": true,
+      "output_globs": [
+        "india.txt"
+      ],
+      "expect_exit_zero": true,
+      "timeout_seconds": 0
+    }
+  ]
+}

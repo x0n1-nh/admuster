@@ -1,0 +1,35 @@
+{
+  "id": "bravo",
+  "name": "BravoCollect",
+  "category": "two",
+  "mandatory": true,
+  "description": "BravoCollect: made up for the tests.",
+  "source": {
+    "type": "github_release",
+    "repo": "example/bravo",
+    "asset_pattern": "^bravo-v[0-9.]+\\.zip$",
+    "tag": "v5.1.0",
+    "sha256": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+    "homepage": "https://bravo.example/"
+  },
+  "archive": true,
+  "executable": "BravoCollect.exe",
+  "default_context": "domain_user",
+  "tasks": [
+    {
+      "id": "bravo-collect",
+      "name": "Bravo Collection",
+      "description": "Bravo Collection: made up.",
+      "args": [
+        "collect",
+        "--into",
+        "{{workdir}}"
+      ],
+      "output_globs": [
+        "bravo.json"
+      ],
+      "timeout_seconds": 900,
+      "expect_exit_zero": true
+    }
+  ]
+}

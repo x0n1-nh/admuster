@@ -1,0 +1,283 @@
+
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… no     -              -            MISSING TOOL
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Offline mode is enabled: the update check is disabled and nothing is contacted.
+Turn offline mode off in Settings to check for newer versions.
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… no     -              -            MISSING TOOL
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Select a tool to download/update:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: 
+IndiaScript is carried inside the program. Writing it to tools/india
+  is likely to raise an antivirus or EDR alert on this machine.
+  Write it to disk now? [y/N]:   Not written.
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… no     -              -            MISSING TOOL
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Select a tool to import a portable copy for:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: Path to file or zip: Version label [imported]: imported AlphaCheck imported (sha256 <SHA256-12>), pinned.
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… yes    imported (pin… imported     READY
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Select a tool to download/update:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: AlphaCheck is pinned at imported. Override the pin? [y/N]: 
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… yes    imported (pin… imported     READY
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Select a tool to download/update:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: install failed: tool foxtrot is manual-source; import an approved portable copy instead
+  (this tool is manual-source; use 'Import a portable copy')
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… yes    imported (pin… imported     READY
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
+Select a tool to pin/unpin:
+  1) EchoLookup
+  2) BravoCollect
+  3) Lima Extra
+  4) AlphaCheck
+  5) DeltaReport
+  6) IndiaScript
+  7) KiloHand
+  8) hotel-query
+  9) CharlieScan
+  10) Golf Inventory
+  11) Foxtrot View
+  12) JulietScript
+Select [1]: tool is not installed.
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… yes    imported (pin… imported     READY
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: Path to file: Expected SHA-256 (blank to just compute): SHA-256: <SHA256>
+Press Enter to continue...
+=== Supported tools ===
+  Tool             Required  Source        Local  Version        Verify       Ready
+  --------------------------------------------------------------------------------------------
+  EchoLookup       MANDATORY manual        no     -              -            MISSING TOOL
+  BravoCollect     MANDATORY github_relea… no     -              -            MISSING TOOL
+  Lima Extra       optional  manual        n/a    -              -            N/A
+  AlphaCheck       optional  github_relea… yes    imported (pin… imported     READY
+  DeltaReport      optional  url           no     -              -            MISSING TOOL
+  IndiaScript      optional  embedded      no     -              -            MISSING TOOL
+  KiloHand         optional  manual        no     -              -            MISSING TOOL
+  hotel-query      optional  manual        no     -              -            MISSING TOOL
+  CharlieScan      optional  github_relea… no     -              -            MISSING TOOL
+  Golf Inventory   optional  builtin       no     -              -            MISSING TOOL
+  Foxtrot View     optional  manual        no     -              -            MISSING TOOL
+  JulietScript     optional  embedded      no     -              -            MISSING TOOL
+
+Tool Manager:
+  1) Check for updates (online)
+  2) Download / update a tool
+  3) Import a portable copy
+  4) Pin / unpin a version
+  5) Verify a file hash
+  6) Integrations (local tools you add)
+  7) Back
+Select [7]: 
